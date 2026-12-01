@@ -1,6 +1,6 @@
-#Proyecto aprendizaje.
+# Proyecto aprendizaje.
 
-##Sistema de Reserva con lista de espera inteligente.
+## Sistema de Reserva con lista de espera inteligente.
 
 Plataforma web de gestion de turnos que automatiza tanto la prevencion de reservas duplicadas como la reasignacion inmediata de horarios cancelados.
 
